@@ -1,6 +1,8 @@
-/* Feuille de style additionnelle : EX-02/style.css */
-/* Exemple :
-section {
-  border-radius: 12px;
+input:valid {
+    background-color: lightgreen;
 }
-*/
+input:invalid {
+    border: 2px solid red;
+}
+Étape 3 Valeurs dans la plage et hors de la plage.
+style.c
