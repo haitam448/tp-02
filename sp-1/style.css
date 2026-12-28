@@ -21,15 +21,11 @@ input:disabled {
     color: #555555;
     cursor: not-allowed;
 }
-
-/* 4. Âge impossible */
 input:out-of-range {
     background-color: red;
     color: white;
     font-weight: bold;
 }
-
-/* 5. Cas urgent coché */
 input:checked {
     outline: 4px solid red;
 }
