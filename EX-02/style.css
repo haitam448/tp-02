@@ -1,24 +1,18 @@
-/* Case cochée : contour orange */
 input:checked {
     outline: 3px solid orange;
 }
 
-/* Champs facultatifs : bordure bleue */
 input:optional {
     border: 3px solid #0b6fbf;
 }
 
-/* Champ obligatoire : bordure rouge */
 input:required {
     border: 3px solid #e74c3c;
 }
 
-/* Champ Code (lecture seule) : fond gris */
 input:read-only:not(:checked) {
     background-color: #dddddd;
 }
-
-/* Âge hors plage */
 input:out-of-range {
     background-color: #ffcccc;
     color: #e74c3c;
