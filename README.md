@@ -1,3 +1,3 @@
-# tp-02
+# PHARMA·SUD
 
 Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
