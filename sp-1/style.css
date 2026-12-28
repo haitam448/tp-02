@@ -1,0 +1,37 @@
+/* 3. Saisie correcte / incorrecte */
+input:valid {
+    border: 3px solid green;
+}
+
+input:invalid {
+    border: 3px solid red;
+}
+
+/* 1. Champs obligatoires */
+input:required {
+    border-left: 10px solid orange;
+}
+
+/* 2. Champs non modifiables */
+input:read-only:not(:checked) {
+    background-color: #dddddd;
+    border: 3px dashed gray;
+}
+
+input:disabled {
+    background-color: #bbbbbb;
+    color: #555555;
+    cursor: not-allowed;
+}
+
+/* 4. Âge impossible */
+input:out-of-range {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+/* 5. Cas urgent coché */
+input:checked {
+    outline: 4px solid red;
+}
