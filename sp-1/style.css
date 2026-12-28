@@ -7,12 +7,10 @@ input:invalid {
     border: 3px solid red;
 }
 
-/* 1. Champs obligatoires */
 input:required {
     border-left: 10px solid orange;
 }
 
-/* 2. Champs non modifiables */
 input:read-only:not(:checked) {
     background-color: #dddddd;
     border: 3px dashed gray;
